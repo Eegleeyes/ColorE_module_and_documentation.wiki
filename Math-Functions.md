@@ -136,3 +136,5 @@ Are all acceptable and will return the original color clamped between `0` and `1
 `print(ColorE:min(example,0,1))` 
 
 This will print out a ColorE object with values **R=1,G=0,B=0** and **color=Color3.new(1,0,0)**.
+
+Essentially, this function combines ColorE:min() and ColorE:max() together.
