@@ -16,6 +16,8 @@ Are all acceptable and will return the original color with all values added by 1
 
 This will print out a ColorE object with values **R=2,G=1,B=1** and **color=Color3.new(2,1,1)**.
 
+`Color + Color` also works
+
 ### **ColorE:sub()**
 ColorE:sub() accepts either a number, a Color3 object, Vector3 object, or another ColorE object.
 
@@ -33,6 +35,8 @@ Are all acceptable and will return the original color with all values subtracted
 `print(red:add(1))` 
 
 This will print out a ColorE object with values **R=0,G=-1,B=-1** and **color=Color3.new(0,-1,-1)**.
+
+`Color - Color` also works
 
 ### **ColorE:mult()**
 ColorE:mult() accepts either a number, a Color3 object, Vector3 object, or another ColorE object.
@@ -52,6 +56,8 @@ Are all acceptable and will return the original color with all values multiplied
 
 This will print out a ColorE object with values **R=1,G=0,B=0** and **color=Color3.new(1,0,0)**.
 
+`Color * Color` also works
+
 ### **ColorE:div()**
 ColorE:div() accepts either a number, a Color3 object, Vector3 object, or another ColorE object.
 
@@ -69,6 +75,8 @@ Are all acceptable and will return the original color with all values divided by
 `print(red:add(1))` 
 
 This will print out a ColorE object with values **R=1,G=0,B=0** and **color=Color3.new(1,0,0)**.
+
+`Color / Color` also works
 
 ### **ColorE:Lerp()**
 ColorE:Lerp() accepts either a Color3 object or another ColorE object and an alpha value to translate the color by.
