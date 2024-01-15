@@ -96,6 +96,8 @@ Here is an example of printing out the values in a ColorE object:
 
 # Constant Initalization Functions:
 These functions simply give a pre-defined ColorE object.
+These functions are now **DEPRICIATED**, you can enable them in the code if you want, but it has been replaced by simply typing the function name like:
+`ColorE.black`
 
 ### **ColorE.black()**
 Returns a ColorE object with the following values:
@@ -154,4 +156,4 @@ Returns a ColorE object with the following values:
 * **color = Color3.new(1,0,1)**
 
 ### **ColorE.random()**
-Returns a ColorE object with random **R,G,B**, and **color** values:
+Returns a Color3 object with random **R,G,B**, and **color** values
